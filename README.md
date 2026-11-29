@@ -14,6 +14,8 @@
 
 - 📫 How to reach me **ahmed.shaaban.alsaidi@gmail.com**
 
+- 🌐 Portfolio: **[www.ahmedalsaidi.tech](http://www.ahmedalsaidi.tech/)**
+
 ## 🛠 &nbsp;Languages and Tools :
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo"  />
