@@ -80,10 +80,10 @@ I build enterprise platforms with **Angular** and **.NET**: learning systems, bo
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=AhmedShaabanAl-Saidi&bg_color=f6f4f0&color=3f3c38&title_color=0f3d4c&line=0f3d4c&point=1a1916&area=true&area_color=0f3d4c&hide_border=true&radius=0&custom_title=Contributions%20in%20the%20last%2031%20days" width="100%" alt="GitHub contributions per day over the last 31 days">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AhmedShaabanAl-Saidi&theme=nord_dark&utcOffset=2">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AhmedShaabanAl-Saidi&theme=nord_bright&utcOffset=2" width="49%" alt="Top languages by commit">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AhmedShaabanAl-Saidi&theme=nord_dark">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AhmedShaabanAl-Saidi&theme=nord_bright" width="49%" alt="Top languages by commit">
 </picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AhmedShaabanAl-Saidi&theme=nord_dark&utcOffset=2">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AhmedShaabanAl-Saidi&theme=nord_bright&utcOffset=2" width="49%" alt="Commits by hour of the day, Cairo time">
-</picture>
+<a href="https://www.ahmedalsaidi.tech/#certificates"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/achievements-dark.svg">
+  <img src="./assets/achievements-light.svg" width="49%" alt="Achievements: McKinsey Forward Program, 2024. Full-stack web development diploma, Route, 2025. Bachelor of Management Information Systems, grade A+. GitHub Pull Shark x3 and Pair Extraordinaire x3.">
+</picture></a>
