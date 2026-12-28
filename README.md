@@ -81,9 +81,9 @@ I build enterprise platforms with **Angular** and **.NET**: learning systems, bo
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AhmedShaabanAl-Saidi&theme=nord_dark">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AhmedShaabanAl-Saidi&theme=nord_bright" width="49%" alt="Top languages by commit">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AhmedShaabanAl-Saidi&theme=nord_bright" width="45%" alt="Top languages by commit">
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://trophy.ryglcloud.net/?username=AhmedShaabanAl-Saidi&title=MultiLanguage,Reviews,Commits,Repositories,Experience,PullRequest&column=3&row=2&margin-w=8&margin-h=8&theme=nord">
-  <img src="https://trophy.ryglcloud.net/?username=AhmedShaabanAl-Saidi&title=MultiLanguage,Reviews,Commits,Repositories,Experience,PullRequest&column=3&row=2&margin-w=8&margin-h=8&theme=flat" width="44%" alt="GitHub trophies for languages, reviews, commits, repositories, experience and pull requests">
+  <source media="(prefers-color-scheme: dark)" srcset="https://trophy.ryglcloud.net/?username=AhmedShaabanAl-Saidi&title=-Issues&column=4&row=2&margin-w=8&margin-h=8&theme=nord">
+  <img src="https://trophy.ryglcloud.net/?username=AhmedShaabanAl-Saidi&title=-Issues&column=4&row=2&margin-w=8&margin-h=8&theme=flat" width="54%" alt="GitHub trophies for languages, reviews, commits, repositories, experience, pull requests, stars and followers">
 </picture>
