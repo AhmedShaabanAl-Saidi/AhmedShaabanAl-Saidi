@@ -83,7 +83,7 @@ I build enterprise platforms with **Angular** and **.NET**: learning systems, bo
   <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AhmedShaabanAl-Saidi&theme=nord_dark">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AhmedShaabanAl-Saidi&theme=nord_bright" width="49%" alt="Top languages by commit">
 </picture>
-<a href="https://www.ahmedalsaidi.tech/#certificates"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/achievements-dark.svg">
-  <img src="./assets/achievements-light.svg" width="49%" alt="Achievements: McKinsey Forward Program, 2024. Full-stack web development diploma, Route, 2025. Bachelor of Management Information Systems, grade A+. GitHub Pull Shark x3 and Pair Extraordinaire x3.">
-</picture></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://trophy.ryglcloud.net/?username=AhmedShaabanAl-Saidi&title=MultiLanguage,Reviews,Commits,Repositories,Experience,PullRequest&column=3&row=2&margin-w=8&margin-h=8&theme=nord">
+  <img src="https://trophy.ryglcloud.net/?username=AhmedShaabanAl-Saidi&title=MultiLanguage,Reviews,Commits,Repositories,Experience,PullRequest&column=3&row=2&margin-w=8&margin-h=8&theme=flat" width="44%" alt="GitHub trophies for languages, reviews, commits, repositories, experience and pull requests">
+</picture>
