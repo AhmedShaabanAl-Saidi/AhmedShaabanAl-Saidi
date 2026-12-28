@@ -12,7 +12,7 @@ I build enterprise platforms with **Angular** and **.NET**: learning systems, bo
 | Project | What I did | Built with |
 | :-- | :-- | :-- |
 | **Ehjz**<br>[Customer](https://new.ehjz.qa/) · [Admin](https://admin.new.ehjz.qa/auth/login) · [Vendor](https://vendor.new.ehjz.qa/auth/login) | Responsible for the frontend of all three apps: search, quotes, bookings, payments and finance | Angular, Nx |
-| **National Investment Bank**<br>and **Egypt Vision**, Ministry of Planning | Built and maintained the web applications at IT-BLOCKS | Angular, ASP.NET MVC, Umbraco, EF Core, SQL Server |
+| **National Investment Bank**<br>and **Egypt Vision**, Ministry of Planning | Built and maintained the web applications at IT-BLOCKS | ASP.NET, Razor Pages, EF Core, SQL Server |
 | **[Rwaq LMS](https://rewaaq.com/auth/login)** | Courses, admissions, user roles and academic workflows, as part of the frontend team | Angular, Nx |
 | **[Leedo](https://www.beta.leedo.org/en)** | E-commerce for sharing profiles over NFC, with 6 customizable themes per profile | Angular |
 | **[Beitseeker](https://www.beitseeker.com/en)** | Improved performance by 30% and added a blog managed from an admin dashboard | Angular |
