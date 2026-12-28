@@ -72,6 +72,18 @@ I build enterprise platforms with **Angular** and **.NET**: learning systems, bo
 ## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=AhmedShaabanAl-Saidi&background=161411&border=4a433b&stroke=4a433b&ring=9fd0db&fire=9fd0db&currStreakNum=f3efe8&sideNums=f3efe8&currStreakLabel=9fd0db&sideLabels=c2bbb2&dates=c2bbb2&border_radius=0">
-  <img src="https://streak-stats.demolab.com?user=AhmedShaabanAl-Saidi&background=f6f4f0&border=d3cbbf&stroke=d3cbbf&ring=0f3d4c&fire=0f3d4c&currStreakNum=1a1916&sideNums=1a1916&currStreakLabel=0f3d4c&sideLabels=3f3c38&dates=3f3c38&border_radius=0" alt="GitHub contributions and streak">
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=AhmedShaabanAl-Saidi&card_width=846&background=161411&border=161411&stroke=4a433b&ring=9fd0db&fire=9fd0db&currStreakNum=f3efe8&sideNums=f3efe8&currStreakLabel=9fd0db&sideLabels=c2bbb2&dates=c2bbb2&border_radius=0">
+  <img src="https://streak-stats.demolab.com?user=AhmedShaabanAl-Saidi&card_width=846&background=f6f4f0&border=f6f4f0&stroke=d3cbbf&ring=0f3d4c&fire=0f3d4c&currStreakNum=1a1916&sideNums=1a1916&currStreakLabel=0f3d4c&sideLabels=3f3c38&dates=3f3c38&border_radius=0" width="100%" alt="Total GitHub contributions, current streak and longest streak">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=AhmedShaabanAl-Saidi&bg_color=161411&color=c2bbb2&title_color=9fd0db&line=9fd0db&point=f3efe8&area=true&area_color=9fd0db&hide_border=true&radius=0&custom_title=Contributions%20in%20the%20last%2031%20days">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AhmedShaabanAl-Saidi&bg_color=f6f4f0&color=3f3c38&title_color=0f3d4c&line=0f3d4c&point=1a1916&area=true&area_color=0f3d4c&hide_border=true&radius=0&custom_title=Contributions%20in%20the%20last%2031%20days" width="100%" alt="GitHub contributions per day over the last 31 days">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AhmedShaabanAl-Saidi&theme=nord_dark&utcOffset=2">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AhmedShaabanAl-Saidi&theme=nord_bright&utcOffset=2" width="49%" alt="Top languages by commit">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AhmedShaabanAl-Saidi&theme=nord_dark&utcOffset=2">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AhmedShaabanAl-Saidi&theme=nord_bright&utcOffset=2" width="49%" alt="Commits by hour of the day, Cairo time">
 </picture>
