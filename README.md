@@ -45,9 +45,9 @@ I build enterprise platforms with **Angular** and **.NET**: learning systems, bo
 
 ## Code you can read
 
-- **[StoreAPI](https://github.com/AhmedShaabanAl-Saidi/StoreAPI)**: a layered .NET 8 store API with JWT auth, Redis caching, Stripe payments, and the Specification, Repository and Unit of Work patterns.
+- **[rose-ecommerce](https://github.com/AhmedShaabanAl-Saidi/rose-ecommerce)** ([live demo](https://rose-ecommerce-nu.vercel.app/home)): a team-built store and admin dashboard in one Nx workspace, with the dashboard as a micro frontend. I worked on the dashboard, Arabic and English support, product search, SEO and deployment. Built with Angular 20, PrimeNG and Tailwind CSS.
 - **[angular-auth-library](https://github.com/AhmedShaabanAl-Saidi/angular-auth-library)**: a reusable Angular 21 auth library. An abstract contract and an adaptor keep apps independent of the backend's response shape.
-- **[FreshCart](https://github.com/AhmedShaabanAl-Saidi/FreshCart)**: an Angular and Tailwind CSS storefront.
+- **[LibrarySystem](https://github.com/AhmedShaabanAl-Saidi/LibrarySystem)**: a C# and .NET 9 console app for managing books, members and loans, built to practice object-oriented design, with data saved as JSON.
 
 ## Stack
 
