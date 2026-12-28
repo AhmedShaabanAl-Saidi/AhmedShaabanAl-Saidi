@@ -1,119 +1,78 @@
-<h1 align="center">Welcome To My GitHub Profile 👋🌎</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" width="100%" alt="Ahmed Al-Saidi, Full-Stack Developer, .NET and Angular, Nasr City, Cairo, Egypt. A request travels from Angular through ASP.NET Core and EF Core to SQL Server and back.">
+</picture>
 
-<p align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=24&pause=1000&color=E97536&center=true&vCenter=true&width=435&lines=A+Software+Engineer+!;A+Full++Stack++Developer+From+Egypt.;Always+Learn+New+Things+!" alt="Typing SVG" /></a>
-</p>
+I build enterprise platforms with **Angular** and **.NET**: learning systems, booking and e-commerce products, and websites for public institutions. I currently work full-time at [IT-BLOCKS](https://it-blocks.com/), part-time on [Ehjz](https://new.ehjz.qa/) in Qatar, and freelance with [Stacknara](https://stacknara.tech/).
 
-<img align="right" src = "https://i.pinimg.com/originals/3f/7e/4e/3f7e4eff7c96e9fe4b8b4b1ff3f7bdb5.gif" width =20%>
+**[Portfolio](https://www.ahmedalsaidi.tech/)** · **[Download my CV](https://www.ahmedalsaidi.tech/Ahmed_Al-Saidi.pdf)** · **[LinkedIn](https://www.linkedin.com/in/ahmed-shaaban-alsaidi/)** · **[Email](mailto:ahmed.shaaban.alsaidi@gmail.com)** · **[WhatsApp](https://wa.me/201067671981)**
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=AhmedShaabanAl-Saidi&label=Profile%20views&color=orange&style=flat" alt="ahmedshaaban" /> </p>
+## In production
 
-- 🌱 I’m currently learning **ASP.Net**
+| Project | What I did | Built with |
+| :-- | :-- | :-- |
+| **Ehjz**<br>[Customer](https://new.ehjz.qa/) · [Admin](https://admin.new.ehjz.qa/auth/login) · [Vendor](https://vendor.new.ehjz.qa/auth/login) | Responsible for the frontend of all three apps: search, quotes, bookings, payments and finance | Angular, Nx |
+| **National Investment Bank**<br>and **Egypt Vision**, Ministry of Planning | Built and maintained the web applications at IT-BLOCKS | Angular, ASP.NET MVC, Umbraco, EF Core, SQL Server |
+| **[Rwaq LMS](https://rewaaq.com/auth/login)** | Courses, admissions, user roles and academic workflows, as part of the frontend team | Angular, Nx |
+| **[Leedo](https://www.beta.leedo.org/en)** | E-commerce for sharing profiles over NFC, with 6 customizable themes per profile | Angular |
+| **[Beitseeker](https://www.beitseeker.com/en)** | Improved performance by 30% and added a blog managed from an admin dashboard | Angular |
+| **[Arabicbyakram](https://www.arabicbyakram.com/home)** | Learning platform, server-rendered for speed and SEO, with behavior analytics | Angular SSR |
+| **[Neuromed Clinics](https://www.neuromedclinics.com/)** | Responsive, SEO-focused site for a neurology center, as part of the frontend team | Angular |
 
-- 👯 Open to collaborating on innovative projects and open-source
+## Career
 
-- 📫 How to reach me **ahmed.shaaban.alsaidi@gmail.com**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/career-dark.svg">
+  <img src="./assets/career-light.svg" width="100%" alt="Career timeline from March 2024 to now. The same roles and dates are listed below.">
+</picture>
 
-- 🌐 Portfolio: **[www.ahmedalsaidi.tech](http://www.ahmedalsaidi.tech/)**
+<details>
+<summary><b>Roles and dates</b></summary>
 
-## 🛠 &nbsp;Languages and Tools :
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="30" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="c++ logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original-wordmark.svg" height="30" alt="SQL Server logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/bootstrap/bootstrap-original.svg" height="30" alt="bootstrap logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jquery/jquery-original.svg" height="30" alt="jquery logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" height="30" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" height="30" alt="dotnetcore logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" height="30" alt="angular logo"  />
-  <img width="12" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/figma/figma-original.svg" height="30" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/sass/sass-original.svg" height="30" alt="sass logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" height="30" alt="npm logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="30" alt="github logo"  />
-  <img width="12" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/netlify/netlify-original.svg" height="30" alt="netlify logo"  />
-  <img width="12" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/postman/postman-original.svg" height="30" alt="postman logo"  />
-  <img width="12" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/visualstudio/visualstudio-original.svg" height="30" alt="vs logo"  />
-  <img width="12" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/vscode/vscode-original.svg" height="30" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/eclipse/eclipse-original.svg" height="30" alt="eclipse logo"  />
-  <img width="12" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/slack/slack-original.svg" height="30" alt="slack logo"  />
-  <img width="12" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/jira/jira-original.svg" height="30" alt="jira logo"  />
-  <img width="12" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/chrome/chrome-original-wordmark.svg" height="30" alt="chrome logo"  />
-  <img width="12" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/firefox/firefox-original.svg" height="30" alt="firefox logo"  />
-  <img width="12" />
-  <img src="https://github.com/devicons/devicon/blob/master/icons/windows11/windows11-original.svg" height="30" alt="windows11 logo"  />
-</div>
+| Role | Where | When |
+| :-- | :-- | :-- |
+| Frontend Web Developer | Ehjz, Qatar (part-time) | Oct 2026 – Present |
+| Frontend architecture and applications | Stacknara (freelance) | Sep 2026 – Present |
+| Full-Stack Developer, .NET and Angular | IT-BLOCKS | Jun 2026 – Present |
+| Frontend Mentor | Elevate Tech (part-time) | Mar 2026 – Dec 2026 |
+| Frontend Web Developer | Medica Scope | Dec 2025 – Jun 2026 |
+| Frontend Advanced Bootcamp, Angular | Elevate Tech | Oct 2025 – Jul 2026 |
+| Frontend Web Developer | Develop Network | Jun 2025 – Dec 2025 |
+| Full-Stack Web Development Diploma | Route | Mar 2024 – May 2025 |
+| Bachelor of Management Information Systems, grade A+ | Higher Institute of Computers and MIS, Tanta | 2018 – 2022 |
 
-###
-## <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzFhYzJkMmQ2MWQ3ZGY3MDhjZTE3MDI2Mzk3NzE1OWQyZTRlMmYwMCZjdD1z/iY8CRBdQXODJSCERIr/giphy.gif" width=5% valign="bottom"> Github Stats :
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AhmedShaabanAl-Saidi&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=AhmedShaabanAl-Saidi&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=8&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
+</details>
 
-###
-<p align="center">
-    <img src="https://streak-stats.demolab.com?user=AhmedShaabanAl-Saidi&theme=dracula&hide_border=false&date_format=j%20M%5B%20Y%5D" alt="AhmedShaabanAl-Saidi" />
-</p>
-</div>
+## Code you can read
 
-###
-## 🏆 GitHub Trophies
-<p align="center">
-    <img src="https://github-profile-trophy.vercel.app/?username=AhmedShaabanAl-Saidi&theme=onestar&row=1&column=7"/>
-</p>
+- **[StoreAPI](https://github.com/AhmedShaabanAl-Saidi/StoreAPI)**: a layered .NET 8 store API with JWT auth, Redis caching, Stripe payments, and the Specification, Repository and Unit of Work patterns.
+- **[angular-auth-library](https://github.com/AhmedShaabanAl-Saidi/angular-auth-library)**: a reusable Angular 21 auth library. An abstract contract and an adaptor keep apps independent of the backend's response shape.
+- **[FreshCart](https://github.com/AhmedShaabanAl-Saidi/FreshCart)**: an Angular and Tailwind CSS storefront.
 
-###
-## Connect with me :
+## Stack
 
-<table>
-  <tr>
-    <td>
-      <a href="https://www.linkedin.com/in/ahmed-shaaban-alsaidi/" target="_blank">
-        <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" width="40" height="40"/>
-      </a>
-    </td>
-    <td>
-      <a href="https://www.facebook.com/profile.php?id=61556497736958&locale=ar_AR" target="_blank">
-        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" width="40" height="40"/>
-      </a>
-    </td>
-    <td>
-      <a href="https://wa.me/201067671981" target="_blank">
-        <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" width="40" height="40"/>
-      </a>
-    </td>
-  </tr>
-</table>
+| Layer | Tools |
+| :-- | :-- |
+| **Frontend** | Angular (Standalone, Signals), TypeScript, RxJS, NgRx, Nx, Tailwind CSS, SCSS, PrimeNG, Bootstrap |
+| **Backend** | C#, ASP.NET Core (Web API, MVC), Entity Framework Core, LINQ, SignalR, SQL Server |
+| **Architecture** | Clean Architecture, SOLID, design patterns, micro frontends, Nx monorepos |
+| **Delivery** | GitHub Actions, CI/CD, unit testing, SSR, SEO, Figma, Jira, SCRUM |
+
+## What colleagues say
+
+> He has a strong full-stack mindset, combining solid frontend skills with a good understanding of backend development.
+>
+> **Eslam Dawood**, Full-Stack .NET Developer, teammate at IT-BLOCKS
+
+> Ahmed takes real ownership of his work and consistently delivers high-quality results on time.
+>
+> **Hassan Helwany**, product delivery leader, managed Ahmed directly
+
+[Read all nine recommendations](https://www.ahmedalsaidi.tech/#recommendations)
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=AhmedShaabanAl-Saidi&background=161411&border=4a433b&stroke=4a433b&ring=9fd0db&fire=9fd0db&currStreakNum=f3efe8&sideNums=f3efe8&currStreakLabel=9fd0db&sideLabels=c2bbb2&dates=c2bbb2&border_radius=0">
+  <img src="https://streak-stats.demolab.com?user=AhmedShaabanAl-Saidi&background=f6f4f0&border=d3cbbf&stroke=d3cbbf&ring=0f3d4c&fire=0f3d4c&currStreakNum=1a1916&sideNums=1a1916&currStreakLabel=0f3d4c&sideLabels=3f3c38&dates=3f3c38&border_radius=0" alt="GitHub contributions and streak">
+</picture>
