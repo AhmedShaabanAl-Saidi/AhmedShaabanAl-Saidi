@@ -58,15 +58,14 @@ I build enterprise platforms with **Angular** and **.NET**: learning systems, bo
 | **Architecture** | Clean Architecture, SOLID, design patterns, micro frontends, Nx monorepos |
 | **Delivery** | GitHub Actions, CI/CD, unit testing, SSR, SEO, Figma, Jira, SCRUM |
 
-## What colleagues say
+## What managers and mentors say
 
-> He has a strong full-stack mindset, combining solid frontend skills with a good understanding of backend development.
->
-> **Eslam Dawood**, Full-Stack .NET Developer, teammate at IT-BLOCKS
-
-> Ahmed takes real ownership of his work and consistently delivers high-quality results on time.
->
-> **Hassan Helwany**, product delivery leader, managed Ahmed directly
+| Who | Recommendation |
+| :-- | :-- |
+| **Ali Shahin**<br>CEO and Founder, IT Legend<br><sub>Managed Ahmed</sub> | “During his time with us, Ahmed consistently demonstrated a high level of commitment and professionalism.” |
+| **Hassan Helwany**<br>Digital Transformation Leader, Product Management<br><sub>Managed Ahmed</sub> | “He thinks through challenges, suggests practical solutions, and always aims to improve the overall user experience rather than just completing tasks.” |
+| **Mahmoud Saeed**<br>Senior Front-End Engineer, Banque du Caire<br><sub>Managed Ahmed</sub> | “Ahmed consistently delivered quality work, learned quickly, and showed strong ownership of his tasks.” |
+| **Abdelmomen Nasr**<br>Senior Frontend Engineer, Vodafone Egypt<br><sub>Mentored Ahmed</sub> | “He was eager to learn, open to feedback, and made great progress in a short time.” |
 
 [Read all nine recommendations](https://www.ahmedalsaidi.tech/#recommendations)
 
